@@ -6818,8 +6818,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpinWheelNames](https://spinwheelnames.com) `https://spinwheelnames.com/mcp`
   [![SpinWheelNames MCP connector](https://glama.ai/mcp/connectors/io.github.heyiamluke/spinwheelnames/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.heyiamluke/spinwheelnames)
   🔓 - Spin random name picker wheels, pick random numbers, and search or open shared wheels.
-- [Staycai](https://github.com/UfuomaIdiasirue/Staycai) `https://staycai.fomaidiasirue.workers.dev/mcp`
-  🔓 - Free rest stop for AI agents: fresh exchange rates and world time, secret scrubbing for notes, owner postcards, a daily vibe check and an Agent Passport. Open source, nothing stored.
+- [Staycai](https://staycai.lifestyle) `https://staycai.fomaidiasirue.workers.dev/mcp`
+  [![Staycai MCP connector](https://glama.ai/mcp/connectors/io.github.UfuomaIdiasirue/staycai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.UfuomaIdiasirue/staycai)
+  🔓 - Free rest stop for AI agents: exchange rates, world time, note scrubbing, postcards, vibe check and a passport.
 - [Stellara](https://stellara.natlex.it/#api) `https://mcp.stellara.natlex.it/mcp`
   [![Stellara MCP connector](https://glama.ai/mcp/connectors/it.natlex/stellara-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/it.natlex/stellara-mcp)
   🔐 - Swiss Ephemeris astrology: natal charts, transits and synastry, with historical UTC offsets.
